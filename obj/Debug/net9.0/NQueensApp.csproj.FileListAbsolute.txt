@@ -1,0 +1,14 @@
+D:\104\瑞嘉\n-Queens\NQueensApp\bin\Debug\net9.0\NQueensApp.exe
+D:\104\瑞嘉\n-Queens\NQueensApp\bin\Debug\net9.0\NQueensApp.deps.json
+D:\104\瑞嘉\n-Queens\NQueensApp\bin\Debug\net9.0\NQueensApp.runtimeconfig.json
+D:\104\瑞嘉\n-Queens\NQueensApp\bin\Debug\net9.0\NQueensApp.dll
+D:\104\瑞嘉\n-Queens\NQueensApp\bin\Debug\net9.0\NQueensApp.pdb
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.AssemblyInfoInputs.cache
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.AssemblyInfo.cs
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.csproj.CoreCompileInputs.cache
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.dll
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\refint\NQueensApp.dll
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.pdb
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\NQueensApp.genruntimeconfig.cache
+D:\104\瑞嘉\n-Queens\NQueensApp\obj\Debug\net9.0\ref\NQueensApp.dll
